@@ -1,0 +1,6 @@
+{
+  "name": "Dr. Almiro Moraes | Ortodontia em Rio Verde – GO",
+  "description": "Página oficial do Dr. Almiro Moraes, cirurgião-dentista especialista em Ortodontia e Ortopedia Facial em Rio Verde – GO. Agende sua avaliação pelo WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
